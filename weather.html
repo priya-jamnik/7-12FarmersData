@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>हवामान माहिती | ७ बारा</title>
+    <link rel="icon" href="farm.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <img src="farm.png" alt="७/12" height="34" />
+                <span class="logo-title">७/12</span>
+                <span class="logo-subtitle">शेतकरी डेटा व्यवस्थापन</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-btn">मुख्यपृष्ठ</a></li>
+                <li><a href="field-details.html" class="nav-btn">शेत तपशील</a></li>
+                <li><a href="crop-management.html" class="nav-btn">पिक व्यवस्थापन</a></li>
+                <li><a href="weather.html" class="nav-btn home">हवामान</a></li>
+                <li><a href="report.html" class="nav-btn">अहवाल</a></li>
+                <li><a href="farmer.html" class="nav-btn">शेतकरी</a></li>
+                <li><a href="settings.html" class="nav-btn">सेटिंग्स</a></li>
+                <li><a href="contact.html" class="nav-btn contact">संपर्क</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="weather-section">
+            <h2 class="weather-title">हवामान माहिती</h2>
+            <div class="weather-desc">सद्य आणि आगामी हवामान अंदाज</div>
+            <div class="weather-row">
+                <div class="weather-today-card">
+                    <div class="weather-today-title">आजचे हवामान</div>
+                    <div class="weather-temp">
+                        <span class="weather-temp-value">28°C</span>
+                        <span class="weather-temp-label">ढगाळ</span>
+                    </div>
+                    <div class="weather-today-stats">
+                        <div><span class="weather-stat-title">आर्द्रता</span><br>65%</div>
+                        <div><span class="weather-stat-title">वार</span><br>12 किमी/ता</div>
+                        <div><span class="weather-stat-title">दृष्यता</span><br>8 किमी</div>
+                        <div><span class="weather-stat-title">दाब</span><br>1013 hPa</div>
+                    </div>
+                </div>
+                <div class="weather-rain-card">
+                    <div class="rain-title">पावसाचा अंदाज</div>
+                    <div class="rain-forecast-row">
+                        <div class="rain-forecast">
+                            <span>आज</span>
+                            <span class="rain-icon">🌧️</span>
+                            <span class="rain-percent">60%</span>
+                        </div>
+                        <div class="rain-forecast">
+                            <span>उद्या</span>
+                            <span class="rain-icon">🌧️</span>
+                            <span class="rain-percent">40%</span>
+                        </div>
+                        <div class="rain-forecast">
+                            <span>परवा</span>
+                            <span class="rain-icon">☀️</span>
+                            <span class="rain-percent">10%</span>
+                        </div>
+                    </div>
+                    <div class="rain-week">
+                        या आठवड्यात <br>15-25 मिमी पाऊस अपेक्षित
+                    </div>
+                </div>
+            </div>
+            <div class="weather-row">
+                <div class="weather-forecast-card">
+                    <div class="forecast-title">7 दिवसांचा अंदाज</div>
+                    <div class="forecast-list">
+                        <div class="forecast-item sunny">
+                            <span>सोमवार</span>
+                            <span>32°/22°</span>
+                            <span>स्वच्छ</span>
+                        </div>
+                        <div class="forecast-item rain">
+                            <span>मंगळवार</span>
+                            <span>28°/20°</span>
+                            <span>हलका पाऊस</span>
+                        </div>
+                        <div class="forecast-item thunder">
+                            <span>बुधवार</span>
+                            <span>26°/18°</span>
+                            <span>वादळी पाऊस</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="weather-advice-card">
+                    <div class="advice-title">शेतकरी सल्ला</div>
+                    <div class="advice-list">
+                        <div class="advice-item sowing">🌱 पेरणी सल्ला<br>पुढील 3 दिवस पाऊस नसल्याने खरीप पिकांची पेरणी योग्य वेळ आहे.</div>
+                        <div class="advice-item irrigation">💧 सिंचन सल्ला<br>आर्द्रता जास्त असल्याने आज सिंचन टाळावे, उद्या सकाळी सिंचन करा.</div>
+                        <div class="advice-item pest">🦗 कीड नियंत्रण<br>उमाळ हवेमानामुळे रोग-कीड वाढू शकते. प्रत्यक्ष निरीक्षणाची</div>
+                        </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

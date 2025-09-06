@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>पिक व्यवस्थापन | ७ बारा</title>
+      <link rel="icon" href="farm.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <img src="farm.png" alt="७/12" height="34" />
+                <span class="logo-title">७/12</span>
+                <span class="logo-subtitle">शेतकरी डेटा व्यवस्थापन</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-btn">मुख्यपृष्ठ</a></li>
+                <li><a href="field-details.html" class="nav-btn">शेत तपशील</a></li>
+                <li><a href="crop-management.html" class="nav-btn home">पिक व्यवस्थापन</a></li>
+                <li><a href="weather.html" class="nav-btn">हवामान</a></li>
+                <li><a href="report.html" class="nav-btn">अहवाल</a></li>
+                <li><a href="farmer.html" class="nav-btn">शेतकरी</a></li>
+                <li><a href="settings.html" class="nav-btn">सेटिंग्स</a></li>
+                <li><a href="contact.html" class="nav-btn contact">संपर्क</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="crop-management-section">
+            <h2 class="crop-title">पिक व्यवस्थापन</h2>
+            <div class="crop-subtitle">पिकांचे नियोजन, मागणी आणि उत्पादन व्यवस्थापन</div>
+            <div class="crop-cards-container">
+                <!-- Tomato Card -->
+                <div class="crop-card">
+                    <div class="crop-card-head">
+                        <span class="crop-name">टोमॅटो</span>
+                        <span class="crop-status badge">ताबड आहे</span>
+                    </div>
+                    <div class="crop-progress">
+                        <label>वाढीचा टप्पा</label>
+                        <span class="progress-value">65%</span>
+                        <div class="progress-bar-container">
+                            <div class="progress-bar" style="width: 65%; background-color: #459636;"></div>
+                        </div>
+                    </div>
+                    <div class="crop-info">
+                        <div>क्षेत्र: 1.5 एकर</div>
+                        <div>लावण्याचा दिनांक: 15 जून</div>
+                        <div>अपेक्षित हंगाम: 20 सप्टें</div>
+                        <div>अपेक्षित उत्पादन: 45 क्विंटल</div>
+                    </div>
+                    <button class="crop-detail-btn">तपशील पहा</button>
+                </div>
+                <!-- Wheat Card -->
+                <div class="crop-card">
+                    <div class="crop-card-head">
+                        <span class="crop-name">गहू</span>
+                        <span class="crop-status badge ready">कापणी तयारी</span>
+                    </div>
+                    <div class="crop-progress">
+                        <label>वाढीचा टप्पा</label>
+                        <span class="progress-value">95%</span>
+                        <div class="progress-bar-container">
+                            <div class="progress-bar" style="width: 95%; background-color: #167920;"></div>
+                        </div>
+                    </div>
+                    <div class="crop-info">
+                        <div>क्षेत्र: 2.0 एकर</div>
+                        <div>लावण्याचा दिनांक: 20 नोव्हें</div>
+                        <div>अपेक्षित हंगाम: 10 एप्रिल</div>
+                        <div>अपेक्षित उत्पादन: 60 क्विंटल</div>
+                    </div>
+                    <button class="crop-detail-btn">तपशील पहा</button>
+                </div>
+                <!-- Corn Card -->
+                <div class="crop-card">
+                    <div class="crop-card-head">
+                        <span class="crop-name">मका</span>
+                        <span class="crop-status badge plan">नियोजनमध्ये</span>
+                    </div>
+                    <div class="crop-progress">
+                        <label>नियोजन स्थिती</label>
+                        <span class="progress-value">20%</span>
+                        <div class="progress-bar-container">
+                            <div class="progress-bar" style="width: 20%; background-color: #e0a600;"></div>
+                        </div>
+                    </div>
+                    <div class="crop-info">
+                        <div>नियोजित क्षेत्र: 1.7 एकर</div>
+                        <div>लावण्याचा दिनांक: 1 जुलै</div>
+                        <div>अपेक्षित हंगाम: 15 ऑक्टो</div>
+                        <div>अपेक्षित उत्पादन: 50 क्विंटल</div>
+                    </div>
+                    <button class="crop-detail-btn planning-btn">नियोजन पूर्ण करा</button>
+                </div>
+                <!-- Add Crop Button -->
+                <button class="add-crop-btn">नवीन पिक जोडा</button>
+            </div>
+            <!-- Crop Calendar Section -->
+            <div class="crop-calendar-section">
+                <h3 class="calendar-title">पिक कॅलेंडर</h3>
+                <div class="calendar-cards">
+                    <div class="calendar-card">
+                        <div class="calendar-head">खरीप हंगाम</div>
+                        <div class="calendar-content">जून – ऑक्टोबर<br><ul><li>भाजी</li><li>मका</li><li>तांदळ</li></ul></div>
+                    </div>
+                    <div class="calendar-card">
+                        <div class="calendar-head">रबी हंगाम</div>
+                        <div class="calendar-content">नोव्हेंबर – एप्रिल<br><ul><li>गहू</li><li>बार्ली</li><li>डाळ</li></ul></div>
+                    </div>
+                    <div class="calendar-card">
+                        <div class="calendar-head">जाईद हंगाम</div>
+                        <div class="calendar-content">मार्च – जून<br><ul><li>उन्हाळी भाजी</li><li>कॉलिंगाड</li><li>चारा</li></ul></div>
+                    </div>
+                    <div class="calendar-card">
+                        <div class="calendar-head">वर्षभर</div>
+                        <div class="calendar-content">सतत<br><ul><li>हरी भाजी</li><li>चारा</li><li>फुले</li></ul></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

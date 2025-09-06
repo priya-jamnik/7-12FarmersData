@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>सेटिंग्स | ७ बारा</title>
+    <link rel="icon" href="farm.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <img src="logo.png" alt="७ बारा" height="34" />
+                <span class="logo-title">७ बारा</span>
+                <span class="logo-subtitle">शेतकरी डेटा व्यवस्थापन</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-btn">मुख्यपृष्ठ</a></li>
+                <li><a href="field-details.html" class="nav-btn">शेत तपशील</a></li>
+                <li><a href="crop-management.html" class="nav-btn">पिक व्यवस्थापन</a></li>
+                <li><a href="weather.html" class="nav-btn">हवामान</a></li>
+                <li><a href="report.html" class="nav-btn">अहवाल</a></li>
+                <li><a href="farmer.html" class="nav-btn">शेतकरी</a></li>
+                <li><a href="settings.html" class="nav-btn home">सेटिंग्स</a></li>
+                <li><a href="contact.html" class="nav-btn contact">संपर्क</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="settings-section">
+            <h2 class="settings-title">सेटिंग्स</h2>
+            <div class="settings-desc">सिस्टम कन्फिगरेशन आणि प्राधान्ये</div>
+            <div class="settings-grid">
+                <div class="settings-card">
+                    <div class="settings-head">सामान्य सेटिंग्स</div>
+                    <div class="settings-switch-row">
+                        <span>सूचना सक्षम करा</span>
+                        <label class="switch">
+                            <input type="checkbox" id="notifySwitch">
+                            <span class="slider"></span>
+                        </label>
+                    </div>
+                    <div class="settings-switch-row">
+                        <span>डार्क मोड</span>
+                        <label class="switch">
+                            <input type="checkbox" id="darkSwitch">
+                            <span class="slider"></span>
+                        </label>
+                    </div>
+                    <div class="settings-switch-row">
+                        <span>ऑटो बॅकअप</span>
+                        <label class="switch">
+                            <input type="checkbox" id="autoBackupSwitch">
+                            <span class="slider"></span>
+                        </label>
+                    </div>
+                    <div class="settings-switch-row">
+                        <span>स्थान ट्रॅकिंग</span>
+                        <label class="switch">
+                            <input type="checkbox" id="locationSwitch">
+                            <span class="slider"></span>
+                        </label>
+                    </div>
+                </div>
+                <div class="settings-card">
+                    <div class="settings-head">भाषा आणि प्रादेशिक सेटिंग्स</div>
+                    <div style="color: black; "  class="settings-radio-row">
+                        <span>भाषा</span>
+                        <div>
+                            <input type="radio" name="lang" id="langMarathi" checked>
+                            <label for="langMarathi">मराठी</label>
+                            <input type="radio" name="lang" id="langHindi">
+                            <label for="langHindi">हिंदी</label>
+                            <input type="radio" name="lang" id="langEnglish">
+                            <label for="langEnglish">English</label>
+                        </div>
+                    </div>
+                    <div style="color: black;" class="settings-select-row">
+                        <span>चलन</span>
+                        <select id="currencySelect">
+                            <option>₹ भारतीय रुपया</option>
+                            <option>US Dollar</option>
+                            <option>Euro</option>
+                        </select>
+                    </div>
+                    <div  style="color: black;" class="settings-radio-row">
+                        <span>मानक एकक</span>
+                        <div>
+                            <input type="radio" name="unit" id="unitMetric" checked>
+                            <label for="unitMetric">मेट्रिक (हेक्टर, किलो)</label>
+                            <input type="radio" name="unit" id="unitImperial">
+                            <label for="unitImperial">इम्पीरियल (एकर, फूट, पाउंड)</label>
+                        </div>
+                    </div>
+                </div>
+                <div class="settings-card">
+                    <div class="settings-head">डेटा व्यवस्थापन</div>
+                    <span>बॅकअप आणि सिंक</span>
+                    <div class="settings-input-row">
+                        <input type="text" placeholder="बॅकअप लोकेशन" id="backupInput">
+                    </div>
+                    <div class="settings-btn-row">
+                        <button class="settings-btn" id="backupBtn">आता बॅकअप करा</button>
+                        <button class="settings-btn" id="restoreBtn">बॅकअपमधून रिस्टोर करा</button>
+                    </div>
+                    <hr>
+                    <span>डेटा एक्सपोर्ट</span>
+                    <div class="settings-btn-row">
+                        <button class="settings-btn">CSV फाइल</button>
+                        <button class="settings-btn">Excel फाइल</button>
+                        <button class="settings-btn">PDF अहवाल</button>
+                    </div>
+                </div>
+                <div class="settings-card">
+                    <div class="settings-head">सिक्युरिटी सेटिंग्स</div>
+                    <span>पासवर्ड सेटिंग्स</span>
+                    <div class="settings-input-row">
+                        <input type="text" placeholder="पासवर्ड बदला" id="passwordInput">
+                    </div>
+                    <div class="settings-check-row">
+                        <input type="checkbox" id="biometricCheck">
+                        <label for="biometricCheck">बायोमेट्रिक प्रमाणीकरण</label>
+                    </div>
+                    <div class="settings-check-row">
+                        <input type="checkbox" id="loginCheck">
+                        <label for="loginCheck">लॉगिन अलर्ट</label>
+                    </div>
+                    <div class="settings-check-row">
+                        <input type="checkbox" id="privacyCheck">
+                        <label for="privacyCheck">गोपनीयता</label>
+                    </div>
+                    <div class="settings-check-row">
+                        <input type="checkbox" id="dataCheck">
+                        <label for="dataCheck">डेटा शेअरिंग</label>
+                    </div>
+                    <div class="settings-check-row">
+                        <input type="checkbox" id="traceCheck">
+                        <label for="traceCheck">ऑडिट/सिक्युरिटीट्रॅकिंग</label>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <script src="script.js"></script>
+    </main>
+</body>
+</html>

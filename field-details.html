@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>शेत तपशील | ७ बारा</title>
+      <link rel="icon" href="farm.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <img src="farm.png" alt="७/12" height="34" />
+                <span class="logo-title">७/12</span>
+                <span class="logo-subtitle">शेतकरी डेटा व्यवस्थापन</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-btn">मुख्यपृष्ठ</a></li>
+                <li><a href="field-details.html" class="nav-btn home">शेत तपशील</a></li>
+                <li><a href="crop-management.html" class="nav-btn">पिक व्यवस्थापन</a></li>
+                <li><a href="weather.html" class="nav-btn">हवामान</a></li>
+                <li><a href="report.html" class="nav-btn">अहवाल</a></li>
+                <li><a href="farmer.html" class="nav-btn">शेतकरी</a></li>
+                <li><a href="settings.html" class="nav-btn">सेटिंग्स</a></li>
+                <li><a href="contact.html" class="nav-btn contact">संपर्क</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="field-details-section">
+            <h2 class="field-title">शेत तपशील</h2>
+            <div class="field-subtitle">संपूर्ण शेत माहिती आणि तपशील</div>
+            <div class="field-details-wrapper">
+                <!-- Left Column: Farm Details -->
+                <div class="field-details-card">
+                    <div class="field-head">शेत #001 - मुख्य शेत <span class="active-badge">सक्रिय</span></div>
+                    <div class="field-stats">
+                        <div class="field-stat">
+                            <span class="stat-value">5.2</span> <span class="stat-label">एकर</span>
+                        </div>
+                        <div class="field-stat">
+                            <span class="stat-value">3</span> <span class="stat-label">पिके</span>
+                        </div>
+                        <div class="field-stat">
+                            <span class="stat-value">85%</span> <span class="stat-label">उत्पादकता</span>
+                        </div>
+                        <div class="field-stat highlight">
+                            <span class="stat-value">चांगली</span>
+                            <span class="stat-label">मातीची गुणवत्ता</span>
+                        </div>
+                    </div>
+                    <div class="field-info">
+                        <div><strong>स्थान</strong>: गाव: रामपूर, तालुका: शिरूर, जिल्हा: पुणे</div>
+                        <div><strong>मालक</strong>: श्री. राम पाटिल</div>
+                        <div><strong>सिंचन प्रकार</strong>: ठिबक सिंचन, बोअरवेल</div>
+                    </div>
+                </div>
+                <!-- Right Column: Active Crops -->
+                <div class="active-crops-card">
+                    <div class="active-title">सक्रिय पिके</div>
+                    <div class="crops-list">
+                        <div class="crop-item">भाजी <span class="crop-badge">2.1 एकर</span></div>
+                        <div class="crop-item">गहू <span class="crop-badge">2.0 एकर</span></div>
+                        <div class="crop-item">डाळ <span class="crop-badge">1.1 एकर</span></div>
+                    </div>
+                    <button class="crop-btn">पिक तपशील पहा</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

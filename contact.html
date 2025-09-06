@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>संपर्क | ७ बारा</title>
+    <link rel="icon" href="farm.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <img src="farm.png" alt="७ बारा" height="34" />
+                <span class="logo-title">७ बारा</span>
+                <span class="logo-subtitle">शेतकरी डेटा व्यवस्थापन</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-btn">मुख्यपृष्ठ</a></li>
+                <li><a href="field-details.html" class="nav-btn">शेत तपशील</a></li>
+                <li><a href="crop-management.html" class="nav-btn">पिक व्यवस्थापन</a></li>
+                <li><a href="weather.html" class="nav-btn">हवामान</a></li>
+                <li><a href="report.html" class="nav-btn">अहवाल</a></li>
+                <li><a href="farmer.html" class="nav-btn">शेतकरी</a></li>
+                <li><a href="settings.html" class="nav-btn">सेटिंग्स</a></li>
+                <li><a href="contact.html" class="nav-btn home">संपर्क</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="contact-section">
+            <h2 class="contact-title">मदत आणि संपर्क</h2>
+            <div class="contact-desc">आपल्या समस्या द्या किंवा मदत मिळवा</div>
+            <div class="contact-grid">
+                <div class="contact-form-area">
+                    <div class="contact-form-card">
+                        <div class="form-head">आम्हाला संदेश पाठवा</div>
+                        <form id="contactForm">
+                            <input type="text" name="name" placeholder="आपले पूर्ण नाव" required>
+                            <input type="email" name="email" placeholder="आपला ईमेल पत्ता" required>
+                            <input type="text" name="phone" placeholder="आपला मोबाइल नंबर" required>
+                            <input type="text" name="subject" placeholder="संपर्काचा विषय" required>
+                            <textarea name="message" placeholder="आपला संदेश येथे लिहा..." required></textarea>
+                            <button type="submit" class="contact-send-btn">संदेश पाठवा</button>
+                        </form>
+                    </div>
+                    <div class="contact-faq-card">
+                        <div class="faq-head">वारंवार विचारले जाणारे प्रश्न</div>
+                        <div  style="color: black;" class="faq-list">
+                            <div class="faq-item">
+                                <strong>डेटा कसा बॅकअप करायचा?</strong><br>
+                                सेटिंग्स पेजवर जाऊन ‘आता बॅकअप करा’ बटन दाबा आणि बॅकअप स्थान निवडा.
+                            </div>
+                            <div class="faq-item">
+                                <strong>नवे खाते कसे जोडावे?</strong><br>
+                                ‘नवे खाते जोड’ बटन दाबून आवश्यक माहिती भरा आणि सेव्ह करा.
+                            </div>
+                            <div class="faq-item">
+                                <strong>हवामान माहिती कशी मिळवायची?</strong><br>
+                                हवामान माहिती पेजवर ताज्या हवामान, पाऊस वारा आणि आर्द्रता बघा.
+                            </div>
+                            <div class="faq-item">
+                                <strong>निळ्या फाईल्स कशे डाउनलोड करावे?</strong><br>
+                                अहवाल पेजवर जाऊन: ‘संपूर्ण अहवाल’ पाहून करा PDF किंवा Excel फाइल्स डाउनलोड करा.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-side-area">
+                    <div class="side-card">
+                        <div class="side-head">संपर्क माहिती</div>
+                        <div style="color: black;" class="side-list">
+                            <div><strong>फोन नंबर</strong>: +91 98765 43210</div>
+                            <div><strong>ईमेल</strong>: support@7bara.com</div>
+                            <div><strong>पत्ता</strong>: पुणे मुख्य कार्यालय रोड, कोथरूड, पुणे - 411005</div>
+                            <div><strong>कार्यकाल</strong>: सोमवार - शुक्रवार: 9:00 AM - 6:00 PM <br> शनिवार: 9:00 AM - 2:00 PM</div>
+                        </div>
+                    </div>
+                    <div class="side-card urgent-card">
+                        <div class="side-head red">तातडीची मदत</div>
+                        <div style="color: black;" class="side-list">
+                            <div>तातडीचे हेल्पलाइन<br>
+                            तातडी समस्या असल्यास तात्काळ मदतीसाठी आपला कॉल करू शकता:<br>
+                            <strong>1800-123-4567 (टोल फ्री)</strong><br>
+                            24/7 उपलब्ध</div>
+                        </div>
+                    </div>
+                    <div class="side-card support-card">
+                        <div class="side-head blue">सपोर्ट सत्र</div>
+                        <div style="color: black;" class="side-list">
+                            <div>समर्थन सत्रात भेटा किंवा मदत मिळवा.<br>
+                            <button class="chat-btn">चॅट बॉट सुरू करा</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="side-card guide-card">
+                        <div class="side-head">ट्युटोरियल आणि मार्गदर्शन</div>
+                        <div class="side-list">
+                            <div><button class="side-link">⏯️ व्हिडिओ ट्युटोरियल पहा</button></div>
+                            <div><button class="side-link">📝 शास्त्रीय मार्गदर्शन वाचायला क्लिक करा</button></div>
+                            <div><button class="side-link">📄 एकसंपूर्ण रिपोर्ट पहा</button></div>
+                            <div><button class="side-link">🌾 नवे टूल पाहू शकता</button></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <script src="script.js"></script>
+    </main>
+</body>
+</html>

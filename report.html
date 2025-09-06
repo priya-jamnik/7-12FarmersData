@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>अहवाल | ७ बारा</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <img src="farm.png" alt="७/12" height="34" />
+                <span class="logo-title">७/12</span>
+                <span class="logo-subtitle">शेतकरी डेटा व्यवस्थापन</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-btn">मुख्यपृष्ठ</a></li>
+                <li><a href="field-details.html" class="nav-btn">शेत तपशील</a></li>
+                <li><a href="crop-management.html" class="nav-btn">पिक व्यवस्थापन</a></li>
+                <li><a href="weather.html" class="nav-btn">हवामान</a></li>
+                <li><a href="report.html" class="nav-btn home">अहवाल</a></li>
+                <li><a href="farmer.html" class="nav-btn">शेतकरी</a></li>
+                <li><a href="settings.html" class="nav-btn">सेटिंग्स</a></li>
+                <li><a href="contact.html" class="nav-btn contact">संपर्क</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="report-section">
+            <h2 class="report-title">अहवाल</h2>
+            <p class="report-desc">उत्पादन, आर्थिक आणि कामगिरी अहवाल</p>
+            <div class="report-cards-row">
+                <div class="report-summary-card">
+                    <div class="summary-value">₹2,45,000</div>
+                    <div class="summary-label">एकूण उत्पन्न</div>
+                    <button class="report-btn">या महिन्यात</button>
+                </div>
+                <div class="report-summary-card">
+                    <div class="summary-value">185</div>
+                    <div class="summary-label">क्विंटल उत्पादन</div>
+                    <button class="report-btn">या हंगामात</button>
+                </div>
+                <div class="report-summary-card">
+                    <div class="summary-value">12</div>
+                    <div class="summary-label">सक्रिय शेत</div>
+                    <button class="report-btn">नविन</button>
+                </div>
+                <div class="report-summary-card">
+                    <div class="summary-value">85%</div>
+                    <div class="summary-label">उत्पादकता</div>
+                    <button class="report-btn">सरासरी</button>
+                </div>
+                <button style="padding-right:10px ; color: white; " class="new-report-btn">नवा अहवाल तयार करा</button>
+            </div>
+            <div class="report-main-grid">
+                <div class="monthly-production-card">
+                    <div class="card-head">मासिक उत्पादन अहवाल</div>
+                    <div class="prod-list">
+                        <div class="prod-item">
+                            टोमॅटो<br><span class="prod-qty">45 क्विंटल</span>
+                            <span class="prod-income">₹90,000 <span class="prod-change up">+15%</span></span>
+                        </div>
+                        <div class="prod-item">
+                            गहू<br><span class="prod-qty">62 क्विंटल</span>
+                            <span class="prod-income">₹1,24,000 <span class="prod-change up">+8%</span></span>
+                        </div>
+                        <div class="prod-item">
+                            कांदा<br><span class="prod-qty">28 क्विंटल</span>
+                            <span class="prod-income">₹56,000 <span class="prod-change down">-3%</span></span>
+                        </div>
+                    </div>
+                    <button class="view-full-report-btn">संपूर्ण अहवाल पहा</button>
+                </div>
+                <div class="expense-card">
+                    <div class="card-head">खर्च विश्लेषण</div>
+                    <div  style="color: black;" class="expense-list">
+                        <div>बी-बियाणे <span class="expense-amt">₹25,000</span></div>
+                        <div>खत <span class="expense-amt">₹40,000</span></div>
+                        <div>कीटनाशके <span class="expense-amt">₹15,000</span></div>
+                        <div>मजुरी <span class="expense-amt">₹35,000</span></div>
+                        <div>इंधन <span class="expense-amt">₹12,000</span></div>
+                        <div class="total-expense-head">एकूण खर्च <span class="expense-amt total">₹1,27,000</span></div>
+                        <div class="total-expense-head due">नफा <span class="expense-amt profit">₹1,18,000</span></div>
+                    </div>
+                </div>
+                <div class="field-performance-card">
+                    <div class="card-head">शेत कामगिरी</div>
+                    <div class="field-performance-list">
+                        <div class="field-item">
+                            शेत #001 <span>92%</span>
+                            <div class="progress-bar-container"><div class="progress-bar" style="width:92%; background-color:#267826;"></div></div>
+                        </div>
+                        <div class="field-item">
+                            शेत #002 <span>87%</span>
+                            <div class="progress-bar-container"><div class="progress-bar" style="width:87%; background-color:#267826;"></div></div>
+                        </div>
+                        <div class="field-item">
+                            शेत #003 <span>78%</span>
+                            <div class="progress-bar-container"><div class="progress-bar" style="width:78%; background-color:#267826;"></div></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="comparison-card">
+                    <div  class="card-head">तुलनात्मक विश्लेषण</div>
+                    <div style="color: black;" class="comparison-list">
+                        <div>
+                            गेल्या वर्षी <span class="comp-amt">₹2,10,000</span>
+                        </div>
+                        <div>
+                            या वर्षी <span class="comp-amt comp-main">₹2,45,000</span>
+                            <span style="color: black;" class="comp-change up"></span>
+                        </div>
+                    </div>
+                </div>
+                <div class="goal-progress-card">
+                    <div class="card-head">लक्ष्य प्रगती</div>
+                    <div class="goal-list">
+                        <div>
+                            वार्षिक उत्पादन
+                            <div class="progress-bar-container"><div class="progress-bar" style="width:75%; background-color:#267826;"></div></div>
+                            <span class="goal-label">75%</span>
+                        </div>
+                        <div>
+                            उच्चतम दर
+                            <div class="progress-bar-container"><div class="progress-bar" style="width:68%; background-color:#267826;"></div></div>
+                            <span class="goal-label">68%</span>
+                        </div>
+                        <div>
+                            गुणवत्ता लक्ष्य
+                            <div class="progress-bar-container"><div class="progress-bar" style="width:85%; background-color:#267826;"></div></div>
+                            <span class="goal-label">85%</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <script src="script.js"></script>
+    </main>
+</body>
+</html>
